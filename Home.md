@@ -4,7 +4,7 @@
 
 ## Plans 🎯
 
-- [백로그]()
+- [백로그](https://docs.google.com/spreadsheets/d/1c50d7zEMozp-_VYhAeqALRVWWtrLNAqQIuU_mvpwaSc/edit?usp=sharing)
 
 ## Rules 🤝
 - [그라운드 룰]()
