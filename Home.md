@@ -9,7 +9,7 @@
 ## Rules 🤝
 - [그라운드 룰]()
 - [스크럼 규칙]()
-- [브랜치 전략 & CI/CD]()
+- [브랜치 전략](https://github.com/boostcamp-2020/Project18-B-iOS/wiki/%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%A0%84%EB%9E%B5-%F0%9F%95%B9)
 
 ## Style Guides 👩‍🎨
 
