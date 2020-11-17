@@ -22,7 +22,7 @@
 - [풀리퀘스트 템플릿](https://github.com/boostcamp-2020/Project18-B-iOS/blob/master/.github/PULL_REQUEST_TEMPLATE.md)
 - [스프린트 회의 로그 템플릿](https://github.com/boostcamp-2020/Project18-B-iOS/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98%EB%A1%9C%EA%B7%B8-%ED%85%9C%ED%94%8C%EB%A6%BF)
 - [데일리 스크럼 및 wrap-up 템플릿](https://github.com/boostcamp-2020/Project18-B-iOS/blob/master/.github/ISSUE_TEMPLATE/scrum---wrap-up-issue-template.md)
-- [주간 회고 템플릿]()
+- [주간 스프린트 회고 템플릿](https://github.com/boostcamp-2020/Project18-B-iOS/wiki/%EC%A3%BC%EA%B0%84-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EA%B3%A0-%ED%85%9C%ED%94%8C%EB%A6%BF)
 
 ## Sprint Meeting Logs 🏃‍♂️
 
