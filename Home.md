@@ -20,7 +20,7 @@
 
 - [이슈 템플릿](https://github.com/boostcamp-2020/Project18-B-iOS/blob/master/.github/ISSUE_TEMPLATE/custom.md)
 - [풀리퀘스트 템플릿](https://github.com/boostcamp-2020/Project18-B-iOS/blob/master/.github/PULL_REQUEST_TEMPLATE.md)
-- [스프린트 회의 로그 템플릿]()
+- [스프린트 회의 로그 템플릿](https://github.com/boostcamp-2020/Project18-B-iOS/blob/master/.github/ISSUE_TEMPLATE/scrum---wrap-up-issue-template.md)
 - [데일리 스크럼 및 wrap-up 템플릿]()
 
 ## Sprint Meeting Logs 🏃‍♂️
