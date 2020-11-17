@@ -31,7 +31,7 @@
 - 회의: 각 주의 Day1
 - 회고: 각 주의 Day5
 
-## Daily Scrum & Wrap-up 🏈
+## 데일리 스크럼 & wrap-up 🏈
 
 | date   |      scrum      |  wrap-up |
 |:----------:|:-------------:|:------:|
