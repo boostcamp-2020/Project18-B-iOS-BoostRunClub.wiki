@@ -19,7 +19,7 @@
 ## Templates Used
 
 - [이슈 템플릿]()
-- [풀리퀘스트 템플릿]()
+- [풀리퀘스트 템플릿](https://github.com/boostcamp-2020/Project18-B-iOS/blob/master/.github/PULL_REQUEST_TEMPLATE.md)
 - [스프린트 회의 로그 템플릿]()
 - [데일리 스크럼 및 wrap-up 템플릿]()
 
