@@ -5,7 +5,7 @@
 ## Plans 🎯
 
 - [백로그](https://docs.google.com/spreadsheets/d/1c50d7zEMozp-_VYhAeqALRVWWtrLNAqQIuU_mvpwaSc/edit?usp=sharing)
-- [기획서]()
+- [기획서](https://github.com/boostcamp-2020/Project18-B-iOS-BoostRunClub/wiki/%EA%B8%B0%ED%9A%8D%EC%84%9C)
 
 ## Rules 🤝
 - [그라운드 룰](https://github.com/boostcamp-2020/Project18-B-iOS/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0-%F0%9F%91%AF%E2%80%8D%E2%99%82%EF%B8%8F)
