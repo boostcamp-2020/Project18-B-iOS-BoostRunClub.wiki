@@ -1,4 +1,4 @@
-## [🏠Home!](https://github.com/boostcamp-2020/Project18-B-iOS-BoostRunClub/wiki)
+## [🏃Boost Run Club!🏃](https://github.com/boostcamp-2020/Project18-B-iOS-BoostRunClub/wiki)
 
 ## 🤝 Rules
 
