@@ -2,11 +2,11 @@
 📁 Project18-B-iOS-BoostRunClub/BoostRunClub/BoostRunClub/  
 ├── 📝 AppDelegate.swift
 ├── 📝 SceneDelegate.swift
-├── 📁 Model
+├── 📁 Models
 │   ├── 📝 Example.swift
 |   ├── 📝 ExampleTest.swift
 |   └── ...
-├── 📁 ViewModel
+├── 📁 ViewModels
 │   ├── 📝 ExampleViewModel.swift
 |   ├── 📝 ExampleViewModelTest.swift
 |   └── ...
