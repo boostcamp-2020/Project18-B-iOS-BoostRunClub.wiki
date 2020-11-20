@@ -28,7 +28,7 @@
 
 | week   |      회의      |  회고 |
 |----------|:-------------:|:------:|
-| 개발 1주차 | 🏃🏻‍♂️ [sprint]()  | ⌛️ [retrospection]()  | 
+| 개발 1주차 | 🏃🏻‍♂️ [sprint]()  | ⌛️ [retrospection](https://github.com/boostcamp-2020/Project18-B-iOS-BoostRunClub/wiki/20201120-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EA%B3%A0)  | 
 | 개발 2주차 | 🏃🏻‍♂️ [sprint]()  | ⌛️ [retrospection]()  |
 | 개발 3주차 | 🏃🏻‍♂️ [sprint]() | ⌛️ [retrospection]()   |
 | 개발 4주차 | 🏃🏻‍♂️ [sprint]() | ⌛️ [retrospection]()   |
