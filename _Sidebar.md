@@ -8,6 +8,7 @@
 
 [🌲브랜치 전략](https://github.com/boostcamp-2020/Project18-B-iOS/wiki/%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%A0%84%EB%9E%B5-%F0%9F%95%B9)
 
+[📁 Directory 구조](https://github.com/boostcamp-2020/Project18-B-iOS-BoostRunClub/wiki/%F0%9F%93%81-Directory-%EA%B5%AC%EC%A1%B0)
 ---
 <details><summary> 😱 Styles & 템플릿 </summary>
 <p>
