@@ -29,6 +29,23 @@
 </details>
 
 ---
+<details><summary> 🤬 주간 회고 </summary>
+<p>
+
+- [1주차](https://github.com/boostcamp-2020/Project18-B-iOS-BoostRunClub/wiki/20201120-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EA%B3%A0)
+
+- [2주차](https://github.com/boostcamp-2020/Project18-B-iOS-BoostRunClub/wiki/20201127-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EA%B3%A0)
+
+- [3주차]()
+
+- [4주차]()
+
+- [5주차]()
+
+</p>
+</details>
+
+---
 
 ## 📔 개발일지
 
