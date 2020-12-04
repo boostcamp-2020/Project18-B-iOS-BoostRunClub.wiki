@@ -29,7 +29,7 @@
 | week   |      회의      |  회고 |
 |----------|:-------------:|:------:|
 | 개발 1주차 | 🏃🏻‍♂️ [sprint](https://github.com/boostcamp-2020/Project18-B-iOS-BoostRunClub/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98-%EB%A1%9C%EA%B7%B8-(1%EC%B0%A8)-%F0%9F%8F%83%E2%80%8D%E2%99%80%EF%B8%8F%F0%9F%8F%83%E2%80%8D%E2%99%82%EF%B8%8F)  | ⌛️ [retrospection](https://github.com/boostcamp-2020/Project18-B-iOS-BoostRunClub/wiki/20201120-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EA%B3%A0)  | 
-| 개발 2주차 | 🏃🏻‍♂️ [sprint](https://github.com/boostcamp-2020/Project18-B-iOS-BoostRunClub/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98-%EB%A1%9C%EA%B7%B8-(2%EC%B0%A8))  | ⌛️ [retrospection](https://github.com/boostcamp-2020/Project18-B-iOS-BoostRunClub/wiki/20201127-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EA%B3%A0)  |
+| 개발 2주차 | 🏃🏻‍♂️ [sprint](https://github.com/boostcamp-2020/Project18-B-iOS-BoostRunClub/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98-%EB%A1%9C%EA%B7%B8-(2%EC%B0%A8))  | ⌛️ [retrospection](https://github.com/boostcamp-2020/Project18-B-iOS-BoostRunClub/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EA%B3%A0--%F0%9F%8F%83%E2%80%8D%E2%99%80%EF%B8%8F%F0%9F%95%90#%EB%B6%80%EB%9F%B0%ED%81%B4-3%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EA%B3%A0--20201204)  |
 | 개발 3주차 | 🏃🏻‍♂️ [sprint]() | ⌛️ [retrospection]()   |
 | 개발 4주차 | 🏃🏻‍♂️ [sprint]() | ⌛️ [retrospection]()   |
 
