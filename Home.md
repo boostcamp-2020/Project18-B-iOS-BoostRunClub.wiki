@@ -59,5 +59,5 @@
 |:----------:|:------:|
 | 2020/11/27 | 📃[ 개발 1주차](https://github.com/boostcamp-2020/Project18-B-iOS-BoostRunClub/wiki/%F0%9F%A4%BC%E2%80%8D%E2%99%80%EF%B8%8F-%EB%B6%80%EC%8A%A4%ED%8A%B8%EB%9F%B0%ED%81%B4%EB%9F%BD-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98#%EA%B0%9C%EB%B0%9C-1%EC%A3%BC%EC%B0%A8-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98) |
 | 2020/12/04 | 📃[ 개발 2주차](https://github.com/boostcamp-2020/Project18-B-iOS-BoostRunClub/wiki/%F0%9F%A4%BC%E2%80%8D%E2%99%80%EF%B8%8F-%EB%B6%80%EC%8A%A4%ED%8A%B8%EB%9F%B0%ED%81%B4%EB%9F%BD-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98#%EA%B0%9C%EB%B0%9C-2%EC%A3%BC%EC%B0%A8-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98) |
-| 2020/12/11 | 📃[ 개발 3주차]() |
+| 2020/12/11 | 📃[ 개발 3주차](https://github.com/boostcamp-2020/Project18-B-iOS-BoostRunClub/wiki/%F0%9F%A4%BC%E2%80%8D%E2%99%80%EF%B8%8F--%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98#-%ED%99%9C%EB%8F%99-%EB%82%B4%EC%9A%A9-2) |
 | 2020/12/18 | 📃[ 개발 4주차]() |
