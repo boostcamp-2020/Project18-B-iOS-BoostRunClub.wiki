@@ -38,7 +38,7 @@
 
 - [3주차]()
 
-- [4주차]()
+- [4주차](https://github.com/boostcamp-2020/Project18-B-iOS-BoostRunClub/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EA%B3%A0--%F0%9F%8F%83%E2%80%8D%E2%99%80%EF%B8%8F%F0%9F%95%90#%EB%B6%80%EB%9F%B0%ED%81%B4-4%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EA%B3%A0--20201211)
 
 - [5주차]()
 
