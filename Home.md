@@ -18,7 +18,7 @@
 
 ## 데일리 회의록 📅
 
-| Day #   |      Document Link      |  Day #    |      Document Link      |  Day #    |      Document Link      |   Day #    |      Document Link      | 
+| Day #   |      Link      |  Day #    |      Link      |  Day #    |      Link      |   Day #    |      Link      | 
 |:----------:|:-------------:|:----------:|:-------------:|:----------:|:-------------:|:----------:|:-------------:|
 | Day 1 | [📕 link](https://github.com/boostcamp-2020/Project18-B-iOS-BoostRunClub/issues/22) |  Day 6 | [📙 link](https://github.com/boostcamp-2020/Project18-B-iOS-BoostRunClub/issues/43) |  Day 11 | -  |  Day 16 | [📗 link](https://github.com/boostcamp-2020/Project18-B-iOS-BoostRunClub/issues/145)  |
 | Day 2 | [📕 link](https://github.com/boostcamp-2020/Project18-B-iOS-BoostRunClub/issues/23) | Day 7 | [📙 link](https://github.com/boostcamp-2020/Project18-B-iOS-BoostRunClub/issues/48) | Day 12 | -  | Day 17 | Pending... |
