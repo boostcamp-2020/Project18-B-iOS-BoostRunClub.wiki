@@ -20,12 +20,12 @@
 
 | Day #   |      Link      |  Day #    |      Link      |  Day #    |      Link      |   Day #    |      Link      | 
 |:----------:|:-------------:|:----------:|:-------------:|:----------:|:-------------:|:----------:|:-------------:|
-| Day 1 | [📕 link](https://github.com/boostcamp-2020/Project18-B-iOS-BoostRunClub/issues/22) |  Day 6 | [📙 link](https://github.com/boostcamp-2020/Project18-B-iOS-BoostRunClub/issues/43) |  Day 11 | -  |  Day 16 | [📗 link](https://github.com/boostcamp-2020/Project18-B-iOS-BoostRunClub/issues/145)  |
-| Day 2 | [📕 link](https://github.com/boostcamp-2020/Project18-B-iOS-BoostRunClub/issues/23) | Day 7 | [📙 link](https://github.com/boostcamp-2020/Project18-B-iOS-BoostRunClub/issues/48) | Day 12 | -  | Day 17 | Pending... |
+| Day 1 | [📕 link](https://github.com/boostcamp-2020/Project18-B-iOS-BoostRunClub/issues/22) |  Day 6 | [📙 link](https://github.com/boostcamp-2020/Project18-B-iOS-BoostRunClub/issues/43) |  Day 11 | 404_Not_Found  |  Day 16 | [📗 link](https://github.com/boostcamp-2020/Project18-B-iOS-BoostRunClub/issues/145)  |
+| Day 2 | [📕 link](https://github.com/boostcamp-2020/Project18-B-iOS-BoostRunClub/issues/23) | Day 7 | [📙 link](https://github.com/boostcamp-2020/Project18-B-iOS-BoostRunClub/issues/48) | Day 12 | 404_Not_Found  | Day 17 | Pending... |
 | Day 3 | [📕 link](https://github.com/boostcamp-2020/Project18-B-iOS-BoostRunClub/issues/27) | Day 8 |[📙 link](https://github.com/boostcamp-2020/Project18-B-iOS-BoostRunClub/issues/49)  | Day 13 | [📘 link](https://github.com/boostcamp-2020/Project18-B-iOS-BoostRunClub/issues/102)  | Day 18 | Pending...  |
-| Day 4 | [📕 link](https://github.com/boostcamp-2020/Project18-B-iOS-BoostRunClub/issues/28) | Day 9 | [📙 link](https://github.com/boostcamp-2020/Project18-B-iOS-BoostRunClub/issues/62)  | Day 14 | -  |  Day 19 | Pending...  |
-| Day 5 | [📕 link](https://github.com/boostcamp-2020/Project18-B-iOS-BoostRunClub/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EA%B3%A0--%F0%9F%8F%83%E2%80%8D%E2%99%80%EF%B8%8F%F0%9F%95%90#%EB%B6%80%EB%9F%B0%ED%81%B4-1%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EA%B3%A0--20201120) | Day 10 | [📙 link](https://github.com/boostcamp-2020/Project18-B-iOS-BoostRunClub/issues/68)  | Day 15 | -  | Day 20 | Pending...  |
-| 2주차 주말 | [📕 link](https://github.com/boostcamp-2020/Project18-B-iOS-BoostRunClub/issues/33)  | 3주차 주말 | [📙 link](https://github.com/boostcamp-2020/Project18-B-iOS-BoostRunClub/issues/72)  | 4주차 주말 | - | 5주차 주말 | Pending...  |
+| Day 4 | [📕 link](https://github.com/boostcamp-2020/Project18-B-iOS-BoostRunClub/issues/28) | Day 9 | [📙 link](https://github.com/boostcamp-2020/Project18-B-iOS-BoostRunClub/issues/62)  | Day 14 | 404_Not_Found  |  Day 19 | Pending...  |
+| Day 5 | [📕 link](https://github.com/boostcamp-2020/Project18-B-iOS-BoostRunClub/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EA%B3%A0--%F0%9F%8F%83%E2%80%8D%E2%99%80%EF%B8%8F%F0%9F%95%90#%EB%B6%80%EB%9F%B0%ED%81%B4-1%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EA%B3%A0--20201120) | Day 10 | [📙 link](https://github.com/boostcamp-2020/Project18-B-iOS-BoostRunClub/issues/68)  | Day 15 | 404_Not_Found  | Day 20 | Pending...  |
+| 2주차 주말 | [📕 link](https://github.com/boostcamp-2020/Project18-B-iOS-BoostRunClub/issues/33)  | 3주차 주말 | [📙 link](https://github.com/boostcamp-2020/Project18-B-iOS-BoostRunClub/issues/72)  | 4주차 주말 | 404_Not_Found | 5주차 주말 | Pending...  |
 
 
 - *스크럼 및 회고는 개발 1주차부터 시작합니다. 기획 주 제외.
