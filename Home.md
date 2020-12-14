@@ -16,6 +16,38 @@
 
 - [코딩 컨벤션 & 커밋 스타일 가이드](https://github.com/boostcamp-2020/Project18-B-iOS/wiki/%EC%BB%A4%EB%B0%8B%EC%8A%A4%ED%83%80%EC%9D%BC-%EA%B0%80%EC%9D%B4%EB%93%9C-%F0%9F%93%9D)
 
+## 데일리 호ㅡ 🏈
+
+| date   |      scrum      | 
+|:----------:|:-------------:|
+| Day 1 | 🏈[log](https://github.com/boostcamp-2020/Project18-B-iOS-BoostRunClub/issues/22) |
+| Day 2 | 🏈[log](https://github.com/boostcamp-2020/Project18-B-iOS-BoostRunClub/issues/23) |
+| Day 3 | 🏈[log](https://github.com/boostcamp-2020/Project18-B-iOS-BoostRunClub/issues/27) |
+| Day 4 | 🏈[log](https://github.com/boostcamp-2020/Project18-B-iOS-BoostRunClub/issues/28) |
+| 2주차 주말 | 🏈[log](https://github.com/boostcamp-2020/Project18-B-iOS-BoostRunClub/issues/33)  |
+| Day 6 | 🏈[log](https://github.com/boostcamp-2020/Project18-B-iOS-BoostRunClub/issues/43) |
+| Day 7 | 🏈[log](https://github.com/boostcamp-2020/Project18-B-iOS-BoostRunClub/issues/48) |
+| Day 8 | 🏈[log](https://github.com/boostcamp-2020/Project18-B-iOS-BoostRunClub/issues/49)  |
+| Day 9 | 🏈[log](https://github.com/boostcamp-2020/Project18-B-iOS-BoostRunClub/issues/62)  |
+| Day 10 | 🏈[log](https://github.com/boostcamp-2020/Project18-B-iOS-BoostRunClub/issues/68)  |
+| 3주차 주말 | 🏈[log](https://github.com/boostcamp-2020/Project18-B-iOS-BoostRunClub/issues/72)  |
+| Day 11 | -  |
+| Day 12 | -  |
+| Day 13 | 🏈[log](https://github.com/boostcamp-2020/Project18-B-iOS-BoostRunClub/issues/102)  |
+| Day 14 | -  |
+| Day 15 | -  |
+| 4주차 주말 | - |
+| Day 16 | 🏈[log](https://github.com/boostcamp-2020/Project18-B-iOS-BoostRunClub/issues/145)  |
+| Day 17 | Pending... |
+| Day 18 | Pending...  |
+| Day 19 | Pending...  |
+| Day 20 | Pending...  |
+| 5주차 주말 | Pending...  |
+
+- *스크럼 및 회고는 개발 1주차부터 시작합니다. 기획 주 제외.
+- scrum: 매일 아침 (어제 한 일/오늘 할 일)
+- wrap-up: 월/화/수/목 퇴근 전 (오늘 하루 회고)
+
 ## Sprint Meeting Logs 🏃‍♂️
 
 | week   |      회의      |  회고 |
@@ -28,24 +60,6 @@
 
 - 회의: 각 주의 Day1
 - 회고: 각 주의 Day5
-
-## 데일리 스크럼 & wrap-up 🏈
-
-| date   |      scrum      |  wrap-up |
-|:----------:|:-------------:|:------:|
-| 2020/11/23 | 🏈[ log]()  | 🌯 [wrap-up]()   |
-| 2020/11/24 | 🏈[ log]()  | 🌯 [wrap-up]()   |
-| 2020/11/25 | 🏈[ log]()  | 🌯 [wrap-up]()   |
-| 2020/11/26 | 🏈[ log]()  | 🌯 [wrap-up]()   |
-| 2020/11/27 | 🏈[ log]()  | -  |
-| 2020/11/30 | 🏈[ log]()  | 🌯 [wrap-up]()   |
-| 2020/12/01 | 🏈[ log]()  | 🌯 [wrap-up]()  |
-| 2020/12/02 | 🏈[log]()  | 🌯 [wrap-up]()  |
-| 2020/12/03 | 🏈[log]()  | 🌯 [wrap-up]()  |
-| 2020/12/04 | 🏈[log]()  | 🌯 [wrap-up]()  |
-- *스크럼 및 회고는 개발 1주차부터 시작합니다. 기획 주 제외.
-- scrum: 매일 아침 (어제 한 일/오늘 할 일)
-- wrap-up: 월/화/수/목 퇴근 전 (오늘 하루 회고)
 
 ## 피어세션 🤼‍♀️
 | date   |  log |
