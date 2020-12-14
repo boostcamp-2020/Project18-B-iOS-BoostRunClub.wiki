@@ -16,7 +16,7 @@
 
 - [코딩 컨벤션 & 커밋 스타일 가이드](https://github.com/boostcamp-2020/Project18-B-iOS/wiki/%EC%BB%A4%EB%B0%8B%EC%8A%A4%ED%83%80%EC%9D%BC-%EA%B0%80%EC%9D%B4%EB%93%9C-%F0%9F%93%9D)
 
-## 데일리 회의록 🏈
+## 데일리 회의록 📅
 
 | date   |      document      |  date   |      document      |  date   |      document      |   date   |      document      | 
 |:----------:|:-------------:|:----------:|:-------------:|:----------:|:-------------:|:----------:|:-------------:|
