@@ -16,14 +16,6 @@
 
 - [코딩 컨벤션 & 커밋 스타일 가이드](https://github.com/boostcamp-2020/Project18-B-iOS/wiki/%EC%BB%A4%EB%B0%8B%EC%8A%A4%ED%83%80%EC%9D%BC-%EA%B0%80%EC%9D%B4%EB%93%9C-%F0%9F%93%9D)
 
-
-## Templates 🖼
-- [풀리퀘스트 템플릿](https://github.com/boostcamp-2020/Project18-B-iOS/blob/master/.github/PULL_REQUEST_TEMPLATE.md)
-- [이슈 템플릿](https://github.com/boostcamp-2020/Project18-B-iOS-BoostRunClub/tree/master/.github/ISSUE_TEMPLATE)
-- [스프린트 회의 로그 템플릿](https://github.com/boostcamp-2020/Project18-B-iOS-BoostRunClub/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98%EB%A1%9C%EA%B7%B8-%ED%85%9C%ED%94%8C%EB%A6%BF-%F0%9F%96%BC)
-- [데일리 스크럼 및 wrap-up 템플릿](https://github.com/boostcamp-2020/Project18-B-iOS/blob/master/.github/ISSUE_TEMPLATE/scrum---wrap-up-issue-template.md)
-- [주간 스프린트 회고 템플릿](https://github.com/boostcamp-2020/Project18-B-iOS-BoostRunClub/wiki/%EC%A3%BC%EA%B0%84-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EA%B3%A0-%ED%85%9C%ED%94%8C%EB%A6%BF-%F0%9F%96%BC)
-
 ## Sprint Meeting Logs 🏃‍♂️
 
 | week   |      회의      |  회고 |
@@ -62,3 +54,10 @@
 | 2020/12/04 | 📃[ 개발 2주차](https://github.com/boostcamp-2020/Project18-B-iOS-BoostRunClub/wiki/%F0%9F%A4%BC%E2%80%8D%E2%99%80%EF%B8%8F-%EB%B6%80%EC%8A%A4%ED%8A%B8%EB%9F%B0%ED%81%B4%EB%9F%BD-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98#%EA%B0%9C%EB%B0%9C-2%EC%A3%BC%EC%B0%A8-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98) |
 | 2020/12/11 | 📃[ 개발 3주차](https://github.com/boostcamp-2020/Project18-B-iOS-BoostRunClub/wiki/%F0%9F%A4%BC%E2%80%8D%E2%99%80%EF%B8%8F--%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98#-%ED%99%9C%EB%8F%99-%EB%82%B4%EC%9A%A9-2) |
 | 2020/12/18 | 📃[ 개발 4주차]() |
+
+## Templates 🖼
+- [풀리퀘스트 템플릿](https://github.com/boostcamp-2020/Project18-B-iOS/blob/master/.github/PULL_REQUEST_TEMPLATE.md)
+- [이슈 템플릿](https://github.com/boostcamp-2020/Project18-B-iOS-BoostRunClub/tree/master/.github/ISSUE_TEMPLATE)
+- [스프린트 회의 로그 템플릿](https://github.com/boostcamp-2020/Project18-B-iOS-BoostRunClub/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98%EB%A1%9C%EA%B7%B8-%ED%85%9C%ED%94%8C%EB%A6%BF-%F0%9F%96%BC)
+- [데일리 스크럼 및 wrap-up 템플릿](https://github.com/boostcamp-2020/Project18-B-iOS/blob/master/.github/ISSUE_TEMPLATE/scrum---wrap-up-issue-template.md)
+- [주간 스프린트 회고 템플릿](https://github.com/boostcamp-2020/Project18-B-iOS-BoostRunClub/wiki/%EC%A3%BC%EA%B0%84-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EA%B3%A0-%ED%85%9C%ED%94%8C%EB%A6%BF-%F0%9F%96%BC)
