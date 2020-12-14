@@ -18,31 +18,15 @@
 
 ## 데일리 회의록 🏈
 
-| date   |      scrum      | 
-|:----------:|:-------------:|
-| Day 1 | 🏈[log](https://github.com/boostcamp-2020/Project18-B-iOS-BoostRunClub/issues/22) |
-| Day 2 | 🏈[log](https://github.com/boostcamp-2020/Project18-B-iOS-BoostRunClub/issues/23) |
-| Day 3 | 🏈[log](https://github.com/boostcamp-2020/Project18-B-iOS-BoostRunClub/issues/27) |
-| Day 4 | 🏈[log](https://github.com/boostcamp-2020/Project18-B-iOS-BoostRunClub/issues/28) |
-| 2주차 주말 | 🏈[log](https://github.com/boostcamp-2020/Project18-B-iOS-BoostRunClub/issues/33)  |
-| Day 6 | 🏈[log](https://github.com/boostcamp-2020/Project18-B-iOS-BoostRunClub/issues/43) |
-| Day 7 | 🏈[log](https://github.com/boostcamp-2020/Project18-B-iOS-BoostRunClub/issues/48) |
-| Day 8 | 🏈[log](https://github.com/boostcamp-2020/Project18-B-iOS-BoostRunClub/issues/49)  |
-| Day 9 | 🏈[log](https://github.com/boostcamp-2020/Project18-B-iOS-BoostRunClub/issues/62)  |
-| Day 10 | 🏈[log](https://github.com/boostcamp-2020/Project18-B-iOS-BoostRunClub/issues/68)  |
-| 3주차 주말 | 🏈[log](https://github.com/boostcamp-2020/Project18-B-iOS-BoostRunClub/issues/72)  |
-| Day 11 | -  |
-| Day 12 | -  |
-| Day 13 | 🏈[log](https://github.com/boostcamp-2020/Project18-B-iOS-BoostRunClub/issues/102)  |
-| Day 14 | -  |
-| Day 15 | -  |
-| 4주차 주말 | - |
-| Day 16 | 🏈[log](https://github.com/boostcamp-2020/Project18-B-iOS-BoostRunClub/issues/145)  |
-| Day 17 | Pending... |
-| Day 18 | Pending...  |
-| Day 19 | Pending...  |
-| Day 20 | Pending...  |
-| 5주차 주말 | Pending...  |
+| date   |      document      |  date   |      document      |  date   |      document      |   date   |      document      | 
+|:----------:|:-------------:|:----------:|:-------------:|:----------:|:-------------:|:----------:|:-------------:|
+| Day 1 | [📕 link](https://github.com/boostcamp-2020/Project18-B-iOS-BoostRunClub/issues/22) |  Day 6 | [📙 link](https://github.com/boostcamp-2020/Project18-B-iOS-BoostRunClub/issues/43) |  Day 11 | -  |  Day 16 | [📗 link](https://github.com/boostcamp-2020/Project18-B-iOS-BoostRunClub/issues/145)  |
+| Day 2 | [📕 link](https://github.com/boostcamp-2020/Project18-B-iOS-BoostRunClub/issues/23) | Day 7 | [📙 link](https://github.com/boostcamp-2020/Project18-B-iOS-BoostRunClub/issues/48) | Day 12 | -  | Day 17 | Pending... |
+| Day 3 | [📕 link](https://github.com/boostcamp-2020/Project18-B-iOS-BoostRunClub/issues/27) | Day 8 |[📙 link](https://github.com/boostcamp-2020/Project18-B-iOS-BoostRunClub/issues/49)  | Day 13 | [📘 link](https://github.com/boostcamp-2020/Project18-B-iOS-BoostRunClub/issues/102)  | Day 18 | Pending...  |
+| Day 4 | [📕 link](https://github.com/boostcamp-2020/Project18-B-iOS-BoostRunClub/issues/28) | Day 9 | [📙 link](https://github.com/boostcamp-2020/Project18-B-iOS-BoostRunClub/issues/62)  | Day 14 | -  |  Day 19 | Pending...  |
+| Day 5 | [📕 link](https://github.com/boostcamp-2020/Project18-B-iOS-BoostRunClub/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EA%B3%A0--%F0%9F%8F%83%E2%80%8D%E2%99%80%EF%B8%8F%F0%9F%95%90#%EB%B6%80%EB%9F%B0%ED%81%B4-1%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EA%B3%A0--20201120) | Day 10 | [📙 link](https://github.com/boostcamp-2020/Project18-B-iOS-BoostRunClub/issues/68)  | Day 15 | -  | Day 20 | Pending...  |
+| 2주차 주말 | [📕 link](https://github.com/boostcamp-2020/Project18-B-iOS-BoostRunClub/issues/33)  | 3주차 주말 | [📙 link](https://github.com/boostcamp-2020/Project18-B-iOS-BoostRunClub/issues/72)  | 4주차 주말 | - | 5주차 주말 | Pending...  |
+
 
 - *스크럼 및 회고는 개발 1주차부터 시작합니다. 기획 주 제외.
 - scrum: 매일 아침 (어제 한 일/오늘 할 일)
