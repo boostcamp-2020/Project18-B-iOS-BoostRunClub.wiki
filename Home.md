@@ -11,9 +11,6 @@
 - [그라운드 룰](https://github.com/boostcamp-2020/Project18-B-iOS/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0-%F0%9F%91%AF%E2%80%8D%E2%99%82%EF%B8%8F)
 - [스크럼 규칙](https://github.com/boostcamp-2020/Project18-B-iOS/wiki/%EC%8A%A4%ED%81%AC%EB%9F%BC-%EA%B7%9C%EC%B9%99-%E2%9C%93)
 - [브랜치 전략](https://github.com/boostcamp-2020/Project18-B-iOS/wiki/%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%A0%84%EB%9E%B5-%F0%9F%95%B9)
-
-### 부런클의 스타일 가이드 👩‍🎨
-
 - [코딩 컨벤션 & 커밋 스타일 가이드](https://github.com/boostcamp-2020/Project18-B-iOS/wiki/%EC%BB%A4%EB%B0%8B%EC%8A%A4%ED%83%80%EC%9D%BC-%EA%B0%80%EC%9D%B4%EB%93%9C-%F0%9F%93%9D)
 
 ### 부런클의 데일리 회의록 📅
