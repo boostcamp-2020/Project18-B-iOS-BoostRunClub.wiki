@@ -2,21 +2,21 @@
 <img src="https://user-images.githubusercontent.com/46217844/99354660-33b6ac00-28ea-11eb-859b-ddedb68c0ec7.png" width="400">
 </p>
 
-## Plans 🎯
+## 부런클의 목표 및 계획 🎯
 
 - [백로그](https://docs.google.com/spreadsheets/d/1c50d7zEMozp-_VYhAeqALRVWWtrLNAqQIuU_mvpwaSc/edit?usp=sharing)
 - [기획서](https://github.com/boostcamp-2020/Project18-B-iOS-BoostRunClub/wiki/%EA%B8%B0%ED%9A%8D%EC%84%9C)
 
-## Rules 🤝
+## 부런클의 팀내 약속 🤝
 - [그라운드 룰](https://github.com/boostcamp-2020/Project18-B-iOS/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0-%F0%9F%91%AF%E2%80%8D%E2%99%82%EF%B8%8F)
 - [스크럼 규칙](https://github.com/boostcamp-2020/Project18-B-iOS/wiki/%EC%8A%A4%ED%81%AC%EB%9F%BC-%EA%B7%9C%EC%B9%99-%E2%9C%93)
 - [브랜치 전략](https://github.com/boostcamp-2020/Project18-B-iOS/wiki/%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%A0%84%EB%9E%B5-%F0%9F%95%B9)
 
-## Style Guides 👩‍🎨
+## 부런클의 스타일 가이드 👩‍🎨
 
 - [코딩 컨벤션 & 커밋 스타일 가이드](https://github.com/boostcamp-2020/Project18-B-iOS/wiki/%EC%BB%A4%EB%B0%8B%EC%8A%A4%ED%83%80%EC%9D%BC-%EA%B0%80%EC%9D%B4%EB%93%9C-%F0%9F%93%9D)
 
-## 데일리 회의록 📅
+## 부런클의 데일리 회의록 📅
 
 | Day #   |      Link      |  Day #    |      Link      |  Day #    |      Link      |   Day #    |      Link      | 
 |:----------:|:-------------:|:----------:|:-------------:|:----------:|:-------------:|:----------:|:-------------:|
@@ -32,7 +32,7 @@
 - scrum: 매일 아침 (어제 한 일/오늘 할 일)
 - wrap-up: 월/화/수/목 퇴근 전 (오늘 하루 회고)
 
-## Sprint Meeting Logs 🏃‍♂️
+## 부런클의 스프린트 회의록 🏃‍♂️
 
 | week   |      회의      |  회고 |
 |----------|:-------------:|:------:|
@@ -45,7 +45,7 @@
 - 회의: 각 주의 Day1
 - 회고: 각 주의 Day5
 
-## 피어세션 🤼‍♀️
+## 부런클의 피어세션 노트 🤼‍♀️
 | date   |  log |
 |:----------:|:------:|
 | 2020/11/27 | 📃[ 개발 1주차](https://github.com/boostcamp-2020/Project18-B-iOS-BoostRunClub/wiki/%F0%9F%A4%BC%E2%80%8D%E2%99%80%EF%B8%8F-%EB%B6%80%EC%8A%A4%ED%8A%B8%EB%9F%B0%ED%81%B4%EB%9F%BD-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98#%EA%B0%9C%EB%B0%9C-1%EC%A3%BC%EC%B0%A8-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98) |
@@ -53,7 +53,7 @@
 | 2020/12/11 | 📃[ 개발 3주차](https://github.com/boostcamp-2020/Project18-B-iOS-BoostRunClub/wiki/%F0%9F%A4%BC%E2%80%8D%E2%99%80%EF%B8%8F--%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98#-%ED%99%9C%EB%8F%99-%EB%82%B4%EC%9A%A9-2) |
 | 2020/12/18 | 📃[ 개발 4주차]() |
 
-## Templates 🖼
+## 부런클의 템플릿 목록 🖼
 - [풀리퀘스트 템플릿](https://github.com/boostcamp-2020/Project18-B-iOS/blob/master/.github/PULL_REQUEST_TEMPLATE.md)
 - [이슈 템플릿](https://github.com/boostcamp-2020/Project18-B-iOS-BoostRunClub/tree/master/.github/ISSUE_TEMPLATE)
 - [스프린트 회의 로그 템플릿](https://github.com/boostcamp-2020/Project18-B-iOS-BoostRunClub/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98%EB%A1%9C%EA%B7%B8-%ED%85%9C%ED%94%8C%EB%A6%BF-%F0%9F%96%BC)
