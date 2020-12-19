@@ -1,7 +1,7 @@
 
 # Week3 Demo 자료
 
-[3주차 데모영상](https://youtu.be/JdQlY4yBk1I)
+# [3주차 데모영상 link](https://youtu.be/JdQlY4yBk1I)
 
 ![](https://i.imgur.com/sxPqgtV.jpg)
 ![](https://i.imgur.com/3Ac15H5.jpg)
