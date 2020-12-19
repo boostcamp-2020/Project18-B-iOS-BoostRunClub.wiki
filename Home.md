@@ -45,10 +45,9 @@
 ### 부런클의 피어세션 노트 🤼‍♀️
 | date   |  log |
 |:----------:|:------:|
-| 2020/11/27 | 📃[ 개발 1주차](https://github.com/boostcamp-2020/Project18-B-iOS-BoostRunClub/wiki/%F0%9F%A4%BC%E2%80%8D%E2%99%80%EF%B8%8F--%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98#%EA%B0%9C%EB%B0%9C-1%EC%A3%BC%EC%B0%A8-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98) |
 | 2020/12/04 | 📃[ 개발 2주차](https://github.com/boostcamp-2020/Project18-B-iOS-BoostRunClub/wiki/%F0%9F%A4%BC%E2%80%8D%E2%99%80%EF%B8%8F--%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98#%EA%B0%9C%EB%B0%9C-2%EC%A3%BC%EC%B0%A8-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98) |
-| 2020/12/11 | 📃[ 개발 3주차]() |
-| 2020/12/18 | 📃[ 개발 4주차]() |
+| 2020/12/11 | 📃[ 개발 3주차](https://github.com/boostcamp-2020/Project18-B-iOS-BoostRunClub/wiki/%F0%9F%A4%BC%E2%80%8D%E2%99%80%EF%B8%8F--%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98#%EA%B0%9C%EB%B0%9C-3%EC%A3%BC%EC%B0%A8-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98) |
+| 2020/12/18 | 📃[ 개발 4주차](https://github.com/boostcamp-2020/Project18-B-iOS-BoostRunClub/wiki/%F0%9F%A4%BC%E2%80%8D%E2%99%80%EF%B8%8F--%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98#%EA%B0%9C%EB%B0%9C-4%EC%A3%BC%EC%B0%A8-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98) |
 
 ### 부런클의 템플릿 목록 🖼
 - [풀리퀘스트 템플릿](https://github.com/boostcamp-2020/Project18-B-iOS/blob/master/.github/PULL_REQUEST_TEMPLATE.md)
