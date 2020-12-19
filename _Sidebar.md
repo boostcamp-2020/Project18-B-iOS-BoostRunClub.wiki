@@ -2,8 +2,6 @@
 
 ## 🤝 Rules
 
-[Project Planning](https://github.com/boostcamp-2020/Project18-B-iOS-BoostRunClub/wiki/Boost-Run-Club-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B3%84%ED%9A%8D-%EB%82%B4%EC%97%AD)
-
 [🤼‍♂️ 그라운드 룰](https://github.com/boostcamp-2020/Project18-B-iOS/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0-%F0%9F%91%AF%E2%80%8D%E2%99%82%EF%B8%8F)
 
 [✓ 스크럼 규칙](https://github.com/boostcamp-2020/Project18-B-iOS-BoostRunClub/wiki/%EC%8A%A4%ED%81%AC%EB%9F%BC-%EA%B7%9C%EC%B9%99-%E2%9C%93)
