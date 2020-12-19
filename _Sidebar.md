@@ -52,7 +52,7 @@
 <details><summary> 개발 발표 자료 </summary>
 <p>
 
-- [1주차 프로젝트 계획발표](https://github.com/boostcamp-2020/Project18-B-iOS-BoostRunClub/wiki/Week1-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B3%84%ED%9A%8D-%EB%B0%9C%ED%91%9C)
+- [1주차 프로젝트 계획발표](https://github.com/boostcamp-2020/Project18-B-iOS-BoostRunClub/wiki/Week5-%EB%84%A4%ED%8A%B8%EC%9B%8C%ED%82%B9-%EB%8D%B0%EC%9D%B4-%EB%A6%AC%ED%97%88%EC%84%A4-%EB%B0%9C%ED%91%9C-%EC%9E%90%EB%A3%8C)
 
 - [2주차 데모 발표 자료](https://github.com/boostcamp-2020/Project18-B-iOS-BoostRunClub/wiki/Week-2-Demo-%EB%B0%9C%ED%91%9C-%EC%9E%90%EB%A3%8C)
 
