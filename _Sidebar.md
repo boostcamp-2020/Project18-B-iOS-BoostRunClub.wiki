@@ -60,7 +60,7 @@
 
 - [3주차 데모 발표 자료](https://github.com/boostcamp-2020/Project18-B-iOS-BoostRunClub/wiki/%F0%9F%93%BA-Demo-%EB%B0%9C%ED%91%9C-%EC%9E%90%EB%A3%8C-(week3))
 
-- [4주차 데모 발표 자료](https://github.com/boostcamp-2020/Project18-B-iOS-BoostRunClub/wiki/Week4-Demo-%EC%9E%90%EB%A3%8C)
+- [4주차 데모 발표 자료](https://github.com/boostcamp-2020/Project18-B-iOS-BoostRunClub/wiki/%F0%9F%93%BA-Demo-%EB%B0%9C%ED%91%9C-%EC%9E%90%EB%A3%8C-(week4))
 
 - [4주차 팀 기술발표 자료](https://github.com/boostcamp-2020/Project18-B-iOS-BoostRunClub/wiki/Week4-%ED%8C%80-%EA%B8%B0%EC%88%A0-%EB%B0%9C%ED%91%9C-%EC%9E%90%EB%A3%8C)
 
