@@ -2,6 +2,8 @@
 
 ## 🤝 Rules
 
+[Project Planning](https://github.com/boostcamp-2020/Project18-B-iOS-BoostRunClub/wiki/Boost-Run-Club-Week1-%EA%B0%9C%EB%B0%9C%EA%B8%B0)
+
 [🤼‍♂️ 그라운드 룰](https://github.com/boostcamp-2020/Project18-B-iOS/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0-%F0%9F%91%AF%E2%80%8D%E2%99%82%EF%B8%8F)
 
 [✓ 스크럼 규칙](https://github.com/boostcamp-2020/Project18-B-iOS-BoostRunClub/wiki/%EC%8A%A4%ED%81%AC%EB%9F%BC-%EA%B7%9C%EC%B9%99-%E2%9C%93)
@@ -44,17 +46,5 @@
 
 </p>
 </details>
-
----
-
-## 📔 개발일지
-
-[Week1](https://github.com/boostcamp-2020/Project18-B-iOS-BoostRunClub/wiki/Boost-Run-Club-Week1-%EA%B0%9C%EB%B0%9C%EA%B8%B0)
-
-[Week2]()
-
-[Week3]()
-
-[Week4]()
 
 ---
